@@ -1,0 +1,5 @@
+D:/XP/5to tetra vol2/Programacion3/Progra3/.utmp/RelWithDebInfo/4g4e5n1c/arm64-v8a/CMakeFiles/edit_cache.dir
+D:/XP/5to tetra vol2/Programacion3/Progra3/.utmp/RelWithDebInfo/4g4e5n1c/arm64-v8a/CMakeFiles/rebuild_cache.dir
+D:/XP/5to tetra vol2/Programacion3/Progra3/.utmp/RelWithDebInfo/4g4e5n1c/arm64-v8a/GameActivity/CMakeFiles/game.dir
+D:/XP/5to tetra vol2/Programacion3/Progra3/.utmp/RelWithDebInfo/4g4e5n1c/arm64-v8a/GameActivity/CMakeFiles/edit_cache.dir
+D:/XP/5to tetra vol2/Programacion3/Progra3/.utmp/RelWithDebInfo/4g4e5n1c/arm64-v8a/GameActivity/CMakeFiles/rebuild_cache.dir

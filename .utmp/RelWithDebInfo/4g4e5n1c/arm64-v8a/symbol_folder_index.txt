@@ -1,0 +1,1 @@
+D:\XP\5to tetra vol2\Programacion3\Progra3\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\build\intermediates\cxx\RelWithDebInfo\4g4e5n1c\obj\arm64-v8a

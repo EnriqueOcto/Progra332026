@@ -1,0 +1,2 @@
+D:\XP_BACKUP\5to tetra vol2\Programacion3\Progra3\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\CMakeLists.txt
+D:\XP_BACKUP\5to tetra vol2\Programacion3\Progra3\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\GameActivity\CMakeLists.txt
